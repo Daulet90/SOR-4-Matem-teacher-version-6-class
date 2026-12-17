@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>БЖБ №4 · Математика · 6Ә · Мұғалімге арналған нұсқа</title>
+<style>
+  :root{--ink:#1b1f24;--muted:#5b6470;--line:#d5d9df;--bg:#f6f7f9;--paper:#fff;--accent:#1f3a5f;--soft:#e8edf4;--ok:#1e6b3a;--oksoft:#e7f3ec;--bad:#9b1c1c;--badsoft:#fbeaea}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Times New Roman",Georgia,serif;font-size:18px;line-height:1.5}
+  .wrap{max-width:900px;margin:0 auto;padding:16px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px 24px;margin-bottom:16px}
+  h1{font-size:25px;margin:0 0 4px;color:var(--accent)}
+  h2{font-size:21px;margin:0 0 12px;color:var(--accent)}
+  h3{font-size:18px;margin:16px 0 6px;color:var(--accent)}
+  .sub{color:var(--muted);font-size:16px}
+  .meta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:14px 0 4px;padding:8px 0}
+  .meta div{display:flex;gap:8px;padding:2px 0;font-size:16.5px}
+  .meta b{min-width:130px;color:var(--muted);font-weight:normal}
+  .sans{font-family:Arial,Helvetica,sans-serif}
+  .tabs{position:sticky;top:0;z-index:10;background:var(--bg);padding:8px 0;display:flex;gap:8px;flex-wrap:wrap}
+  .tabs button{padding:9px 16px;font-size:15px;border:1px solid #b9c0c9;background:#fff;border-radius:4px;cursor:pointer;font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+  .tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .tabs .print{margin-left:auto}
+  table{width:100%;border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+  th{background:var(--soft);color:var(--accent);font-weight:bold}
+  td.c,th.c{text-align:center}
+  tfoot td{font-weight:bold;background:#fafbfc}
+  .task{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:18px 22px;margin-bottom:14px;page-break-inside:avoid}
+  .thead{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:10px;align-items:baseline}
+  .tnum{font-weight:bold;color:var(--accent);font-size:19px}
+  .tgoal{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;color:var(--muted)}
+  .opts{margin:8px 0 4px;padding:0;list-style:none}
+  .opts li{border:1px solid var(--line);border-radius:4px;padding:6px 10px;margin:5px 0;display:flex;gap:10px;align-items:center}
+  .opts li .let{width:24px;height:24px;flex:0 0 24px;border:1px solid #9aa4b1;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--muted)}
+  .opts li.right{border-color:var(--ok);background:var(--oksoft)}
+  .opts li.right .let{background:var(--ok);border-color:var(--ok);color:#fff}
+  .opts li.right::after{content:"дұрыс";margin-left:auto;font-family:Arial,Helvetica,sans-serif;font-size:12.5px;color:var(--ok);font-weight:bold}
+  .plabel{margin-top:10px}
+  .ans{display:inline-block;margin:6px 0 2px;padding:5px 12px;border:1px solid var(--ok);background:var(--oksoft);color:var(--ok);border-radius:4px;font-weight:bold}
+  .sol{margin-top:12px;border-left:3px solid var(--accent);background:#fafbfc;padding:8px 14px}
+  .sol .h{font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:var(--accent);text-transform:uppercase;letter-spacing:.4px;margin-bottom:4px}
+  .sol p{margin:4px 0}
+  .err{margin-top:10px;border-left:3px solid var(--bad);background:var(--badsoft);padding:7px 14px;font-family:Arial,Helvetica,sans-serif;font-size:14.5px}
+  .err b{color:var(--bad)}
+  .crit{margin-top:12px}
+  .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 2px;font-size:.92em;line-height:1.15}
+  .fr>span:first-child{border-bottom:1px solid currentColor;padding:0 3px}
+  .fr>span:last-child{padding:0 3px}
+  .note{font-family:Arial,Helvetica,sans-serif;font-size:14.5px;color:#333}
+  .note li{margin:3px 0}
+  .hidden{display:none}
+  @media (max-width:560px){body{font-size:17px}.card,.task{padding:14px}.meta b{min-width:100px}table{font-size:13px}}
+  @media print{
+    body{background:#fff;font-size:13pt}
+    .tabs{display:none}
+    .wrap{max-width:none;padding:0}
+    .card,.task{border:none;padding:6px 0;margin-bottom:8px}
+    .variant{display:block!important;page-break-before:always}
+    .variant:first-of-type{page-break-before:auto}
+    #pKey{page-break-before:always}
+    #pKey,#pInfo{display:block!important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card">
+    <h1>Бөлім бойынша жиынтық бағалау №4</h1>
+    <div class="sub">6.2В «Алгебралық өрнектер» · <b>Мұғалімге арналған нұсқа: шешімдер, жауаптар, бағалау критерийлері</b></div>
+    <div class="meta">
+      <div><b>Пән:</b><span>Математика</span></div>
+      <div><b>Сынып:</b><span>6Ә</span></div>
+      <div><b>Уақыты:</b><span>30 минут</span></div>
+      <div><b>Жалпы балл:</b><span>15</span></div>
+      <div><b>Мұғалім:</b><span>Математика пәнінің мұғалімі – Кунгозин Даулет Багдашұлы</span></div>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button data-p="pInfo" class="on">Критерийлер</button>
+    <button data-p="pV1">1-нұсқа</button>
+    <button data-p="pV2">2-нұсқа</button>
+    <button data-p="pKey">Жауаптар кілті</button>
+    <button class="print" onclick="window.print()">Басып шығару</button>
+  </div>
+
+  <!-- Критерийлер -->
+  <section id="pInfo" class="panel">
+    <div class="card">
+      <h2>Оқу мақсаттары мен бағалау критерийлері</h2>
+      <table>
+        <thead><tr><th>Оқу мақсаты</th><th>Бағалау критерийі</th><th class="c">Тапсырма №</th></tr></thead>
+        <tbody id="goalTable"></tbody>
+      </table>
+      <h3>Ойлау дағдыларының деңгейі</h3>
+      <table>
+        <thead><tr><th>Деңгей</th><th class="c">Тапсырмалар</th><th class="c">Балл</th></tr></thead>
+        <tbody>
+          <tr><td>Білу және түсіну</td><td class="c">1, 3, 5, 6, 8</td><td class="c">5</td></tr>
+          <tr><td>Қолдану</td><td class="c">2, 7, 9, 10</td><td class="c">6</td></tr>
+          <tr><td>Жоғары деңгей дағдылары</td><td class="c">4, 11</td><td class="c">4</td></tr>
+        </tbody>
+        <tfoot><tr><td>Барлығы</td><td class="c">11</td><td class="c">15</td></tr></tfoot>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Тексеру ережелері</h2>
+      <ul class="note">
+        <li>Таңдау сұрақтары: дұрыс нұсқа таңдалса – 1 балл, әйтпесе – 0.</li>
+        <li>Сандық жауаптар: тең мәнді жазулар дұрыс деп есептеледі (мысалы, <i>−1/2</i> = <i>−0,5</i>; <i>3 600</i> = <i>3600</i>). Жауапсыз сұрақ – 0 балл.</li>
+        <li>Бірнеше бөлімі бар тапсырмалар (7, 10, 11) әр бөлім бойынша жеке бағаланады.</li>
+        <li>Тест кезінде вкладканы әр жасыру үшін қорытынды балдан 1 балл шегеріледі (балл 0-ден төмен түспейді). Жасыру саны Google Таблицада көрсетіледі.</li>
+        <li>Уақыт біткенде жұмыс автоматты түрде жіберіледі; кестеде «Уақыт бітті ме? – Иә» деп белгіленеді.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="pV1" class="panel variant hidden"></section>
+  <section id="pV2" class="panel variant hidden"></section>
+
+  <section id="pKey" class="panel hidden">
+    <div class="card">
+      <h2>Жауаптар кілті</h2>
+      <table>
+        <thead><tr><th class="c">№</th><th>Оқу мақсаты</th><th>1-нұсқа</th><th>2-нұсқа</th><th class="c">Балл</th></tr></thead>
+        <tbody id="keyBody"></tbody>
+        <tfoot><tr><td colspan="4">Барлығы</td><td class="c">15</td></tr></tfoot>
+      </table>
+    </div>
+  </section>
+
+</div>
+
+<script>
+const F = (a,b) => `<span class="fr"><span>${a}</span><span>${b}</span></span>`;
+const LET = ['A','B','C','D'];
+
+/* Оқу мақсаттары */
+const GOALS = [
+  ['6.2.1.1','алгебралық өрнек ұғымын меңгеру','Айнымалысы бар алгебралық өрнекті сандық өрнектен, теңдеуден және теңсіздіктен ажыратады','1'],
+  ['6.2.1.2','айнымалылардың берілген рационал мәндері үшін алгебралық өрнектердің мәндерін есептеу','Айнымалылардың рационал мәндерін қойып, өрнектің мәнін есептейді','2'],
+  ['6.2.1.3','алгебралық өрнектегі айнымалының мүмкін мәндерін табу','Бөлшектің бөлімін нөлге айналдыратын мәнді анықтайды','3'],
+  ['6.2.1.4','айнымалылардың қандай мәндерінде алгебралық өрнектің практикалық есептер мәнмәтінінде мағынасы бар болатынын түсіну','Есептің мазмұнына сай айнымалының мәндер жиынын анықтайды','4'],
+  ['6.2.1.5','жақшаны ашу ережелерін білу','Алдында «−» таңбасы бар жақшаны ашады','5'],
+  ['6.2.1.6','коэффициент, ұқсас мүшелер ұғымдарының анықтамаларын білу','Бірмүшенің коэффициентін анықтайды','6'],
+  ['6.2.1.7','алгебралық өрнектерде ұқсас мүшелерді біріктіруді орындау','Ұқсас мүшелерді біріктіреді','7'],
+  ['6.2.1.8','тепе-теңдік және тепе-тең түрлендіру анықтамаларын білу','Тепе-теңдікті таниды','8'],
+  ['6.2.1.9','алгебралық өрнектерді тепе-тең түрлендіруді орындау','Өрнекті ықшамдап, мәнін есептейді','9, 10'],
+  ['6.5.2.4','мәтінді есептер шығаруда айнымалысы бар өрнектер мен формулалар құрастыру','Мәтінді есеп бойынша формула құрастырады және оны қолданады','11']
+];
+
+/* Тапсырмалар: шарт, жауап, шешім, дескрипторлар, типтік қателер */
+const V = {
+1: [
+ { goal:'6.2.1.1', text:'Төмендегілердің қайсысы айнымалысы бар алгебралық өрнек?',
+   parts:[{type:'choice', options:['3 · 4 + 5','3<i>a</i> + 5','7 &gt; 2','<i>x</i> = 4'], correct:1}],
+   sol:['3 · 4 + 5 – сандық өрнек (айнымалы жоқ).','7 &gt; 2 – теңсіздік, <i>x</i> = 4 – теңдеу; бұлар өрнек емес.','3<i>a</i> + 5 – айнымалысы бар алгебралық өрнек.'],
+   desc:[['Айнымалысы бар өрнекті таңдайды',1]],
+   err:'Сандық өрнекті (3 · 4 + 5) алгебралық өрнек деп таңдау.' },
+ { goal:'6.2.1.2', text:`<i>a</i> = −2, <i>b</i> = ${F(1,3)} болғанда 2<i>a</i> − 3<i>b</i> өрнегінің мәнін табыңыз.`,
+   parts:[{type:'num', answer:'−5'}],
+   sol:[`2 · (−2) − 3 · ${F(1,3)} = −4 − 1 = <b>−5</b>`],
+   desc:[['Мәндерді қойып, өрнектің мәнін дұрыс есептейді',1]],
+   err:'2 · (−2) көбейтіндісінің таңбасында қателесу (4 − 1 = 3).' },
+ { goal:'6.2.1.3', text:`${F(5,'<i>x</i> − 4')} өрнегіндегі <i>x</i> айнымалысы қандай мәнді қабылдай алмайды?`,
+   parts:[{type:'num', answer:'4'}],
+   sol:['Нөлге бөлуге болмайды, сондықтан бөлім нөлге тең болмауы керек.','<i>x</i> − 4 ≠ 0  ⇒  <i>x</i> ≠ <b>4</b>'],
+   desc:[['Бөлімді нөлге айналдыратын мәнді табады',1]],
+   err:'Жауапқа −4 немесе 0 жазу.' },
+ { goal:'6.2.1.4', text:'Тіктөртбұрыштың ұзындығы <i>x</i> см, ал ені (<i>x</i> − 3) см. <i>x</i>-тің қандай мәндерінде бұл өрнектер есептің мағынасына сай болады?',
+   parts:[{type:'choice', options:['<i>x</i> &gt; 0','<i>x</i> &gt; 3','<i>x</i> &lt; 3','<i>x</i> – кез келген сан'], correct:1}],
+   sol:['Қабырғалардың ұзындығы оң сан болуы керек:','<i>x</i> &gt; 0 және <i>x</i> − 3 &gt; 0, яғни <i>x</i> &gt; 3.','Екі шарт бірге орындалуы үшін <b><i>x</i> &gt; 3</b>.'],
+   desc:[['Қабырғалардың оң болу шартын ескеріп, мәндер жиынын анықтайды',1]],
+   err:'Тек бір шартты ескеру (<i>x</i> &gt; 0).' },
+ { goal:'6.2.1.5', text:'Жақшаны ашыңыз: −(2<i>a</i> − 5<i>b</i> + 3)',
+   parts:[{type:'choice', options:['−2<i>a</i> − 5<i>b</i> + 3','−2<i>a</i> + 5<i>b</i> − 3','2<i>a</i> − 5<i>b</i> − 3','−2<i>a</i> + 5<i>b</i> + 3'], correct:1}],
+   sol:['Жақша алдында «−» таңбасы болса, жақша ішіндегі әр қосылғыштың таңбасы қарама-қарсыға өзгереді:','−(2<i>a</i> − 5<i>b</i> + 3) = <b>−2<i>a</i> + 5<i>b</i> − 3</b>'],
+   desc:[['Жақшадағы барлық мүшелердің таңбасын өзгертеді',1]],
+   err:'Тек бірінші мүшенің таңбасын өзгерту.' },
+ { goal:'6.2.1.6', text:'Өрнекті ықшамдап, коэффициентін табыңыз: −3,5 · <i>a</i> · (−2) · <i>b</i>',
+   parts:[{type:'num', answer:'7'}],
+   sol:['Сандық көбейткіштерді көбейтеміз: −3,5 · (−2) = 7.','−3,5 · <i>a</i> · (−2) · <i>b</i> = 7<i>ab</i>  ⇒  коэффициенті <b>7</b>.'],
+   desc:[['Сандық көбейткіштердің көбейтіндісін таңбасын ескеріп табады',1]],
+   err:'Таңба ережесін ұмыту (−7).' },
+ { goal:'6.2.1.7', text:'Ұқсас қосылғыштарды біріктіріңіз: 5<i>x</i> − 3<i>y</i> − 8<i>x</i> + 7<i>y</i>. Нәтижені □<i>x</i> + □<i>y</i> түрінде жазғанда коэффициенттерді енгізіңіз.',
+   parts:[{type:'num', label:'<i>x</i>-тің коэффициенті:', answer:'−3'},{type:'num', label:'<i>y</i>-тің коэффициенті:', answer:'4'}],
+   sol:['(5<i>x</i> − 8<i>x</i>) + (−3<i>y</i> + 7<i>y</i>) = −3<i>x</i> + 4<i>y</i>','<i>x</i>-тің коэффициенті <b>−3</b>, <i>y</i>-тің коэффициенті <b>4</b>.'],
+   desc:[['<i>x</i> бар ұқсас мүшелерді біріктіреді',1],['<i>y</i> бар ұқсас мүшелерді біріктіреді',1]],
+   err:'5 − 8 = 3 деп таңбасыз жазу.' },
+ { goal:'6.2.1.8', text:'Қай теңдік тепе-теңдік болып табылады?',
+   parts:[{type:'choice', options:['2(<i>x</i> + 1) = 2<i>x</i> + 1','<i>a</i> − <i>b</i> = <i>b</i> − <i>a</i>','3(<i>a</i> − 2) = 3<i>a</i> − 6','(−<i>a</i>) · <i>b</i> = <i>ab</i>'], correct:2}],
+   sol:['Тепе-теңдік – айнымалылардың кез келген мәнінде дұрыс болатын теңдік.','2(<i>x</i> + 1) = 2<i>x</i> + 2 ≠ 2<i>x</i> + 1; <i>a</i> = 1, <i>b</i> = 0 болса 1 ≠ −1; (−<i>a</i>) · <i>b</i> = −<i>ab</i>.','3(<i>a</i> − 2) = 3<i>a</i> − 6 – үлестірімділік заңы бойынша әрқашан дұрыс.'],
+   desc:[['Тепе-теңдікті анықтамасы бойынша таниды',1]],
+   err:'2(<i>x</i> + 1) өрнегінде екінші қосылғышты көбейтпеу.' },
+ { goal:'6.2.1.9', text:'Өрнекті ықшамдаңыз: 0,5(4<i>a</i> − 6) + 3(<i>a</i> + 1). Нәтиже □ · <i>a</i> түрінде болады. Бос орынға келетін санды жазыңыз.',
+   parts:[{type:'num', answer:'5'}],
+   sol:['0,5 · 4<i>a</i> − 0,5 · 6 + 3<i>a</i> + 3 = 2<i>a</i> − 3 + 3<i>a</i> + 3','= (2<i>a</i> + 3<i>a</i>) + (−3 + 3) = <b>5<i>a</i></b>'],
+   desc:[['Жақшаларды ашып, ұқсас мүшелерді біріктіреді',1]],
+   err:'0,5 · 6 көбейтіндісін есептемей, −6 деп қалдыру.' },
+ { goal:'6.2.1.9', text:`3(2<i>x</i> − 1) − 2(<i>x</i> − 4) өрнегін ықшамдап, <i>x</i> = −${F(1,2)} болғандағы мәнін табыңыз.`,
+   parts:[{type:'choice', label:'а) Ықшамдалған түрі:', options:['4<i>x</i> − 11','4<i>x</i> + 5','8<i>x</i> + 5','4<i>x</i> + 11'], correct:1},{type:'num', label:'ә) Өрнектің мәні:', answer:'3'}],
+   sol:['3(2<i>x</i> − 1) − 2(<i>x</i> − 4) = 6<i>x</i> − 3 − 2<i>x</i> + 8 = <b>4<i>x</i> + 5</b>',`<i>x</i> = −${F(1,2)}: 4 · (−${F(1,2)}) + 5 = −2 + 5 = <b>3</b>`],
+   desc:[['Өрнекті тепе-тең түрлендіріп ықшамдайды',1],['Ықшамдалған өрнектің мәнін есептейді',1]],
+   err:'−2(<i>x</i> − 4) жақшасын ашқанда −8 деп жазу (4<i>x</i> − 11).' },
+ { goal:'6.5.2.4', text:'Бір килограмм алманың бағасы 450 теңге, бір килограмм алмұрттың бағасы 600 теңге. Айгерім <i>a</i> кг алма және <i>b</i> кг алмұрт сатып алды.',
+   parts:[{type:'choice', label:'а) Сатып алу құнын (<i>S</i>) өрнектейтін формула:', options:['<i>S</i> = 450 + 600 + <i>a</i> + <i>b</i>','<i>S</i> = 450<i>a</i> + 600<i>b</i>','<i>S</i> = 1050(<i>a</i> + <i>b</i>)','<i>S</i> = 600<i>a</i> + 450<i>b</i>'], correct:1},
+          {type:'num', label:'ә) <i>a</i> = 4, <i>b</i> = 3 болғанда <i>S</i> (теңге):', answer:'3600'},
+          {type:'num', label:'б) 5000 теңгеден қалған ақша (теңге):', answer:'1400'}],
+   sol:['Алманың құны – 450<i>a</i>, алмұрттың құны – 600<i>b</i>. Демек <b><i>S</i> = 450<i>a</i> + 600<i>b</i></b>.','<i>S</i> = 450 · 4 + 600 · 3 = 1800 + 1800 = <b>3600</b> теңге.','5000 − 3600 = <b>1400</b> теңге.'],
+   desc:[['Мәтін бойынша формула құрастырады',1],['Формула бойынша мәнін есептейді',1],['Қалған ақшаны табады',1]],
+   err:'Бағаларды шатастыру (600<i>a</i> + 450<i>b</i>).' }
+],
+2: [
+ { goal:'6.2.1.1', text:'Төмендегілердің қайсысы айнымалысы бар алгебралық өрнек?',
+   parts:[{type:'choice', options:['7 − 2 · 3','5 &lt; 9','4<i>y</i> − 1','<i>y</i> = 2'], correct:2}],
+   sol:['7 − 2 · 3 – сандық өрнек.','5 &lt; 9 – теңсіздік, <i>y</i> = 2 – теңдеу.','4<i>y</i> − 1 – айнымалысы бар алгебралық өрнек.'],
+   desc:[['Айнымалысы бар өрнекті таңдайды',1]],
+   err:'Теңдеуді (<i>y</i> = 2) өрнек деп таңдау.' },
+ { goal:'6.2.1.2', text:`<i>a</i> = −1, <i>b</i> = ${F(1,2)} болғанда 3<i>a</i> − 2<i>b</i> өрнегінің мәнін табыңыз.`,
+   parts:[{type:'num', answer:'−4'}],
+   sol:[`3 · (−1) − 2 · ${F(1,2)} = −3 − 1 = <b>−4</b>`],
+   desc:[['Мәндерді қойып, өрнектің мәнін дұрыс есептейді',1]],
+   err:'−3 − 1 = −2 деп есептеу.' },
+ { goal:'6.2.1.3', text:`${F(7,'<i>x</i> + 3')} өрнегіндегі <i>x</i> айнымалысы қандай мәнді қабылдай алмайды?`,
+   parts:[{type:'num', answer:'−3'}],
+   sol:['Бөлім нөлге тең болмауы керек:','<i>x</i> + 3 ≠ 0  ⇒  <i>x</i> ≠ <b>−3</b>'],
+   desc:[['Бөлімді нөлге айналдыратын мәнді табады',1]],
+   err:'Жауапқа 3 жазу (таңбаны ескермеу).' },
+ { goal:'6.2.1.4', text:'Тіктөртбұрыштың ұзындығы (<i>y</i> + 2) см, ал ені (<i>y</i> − 5) см. <i>y</i>-тің қандай мәндерінде бұл өрнектер есептің мағынасына сай болады?',
+   parts:[{type:'choice', options:['<i>y</i> &gt; 2','<i>y</i> &gt; −2','<i>y</i> &gt; 5','<i>y</i> &lt; 5'], correct:2}],
+   sol:['<i>y</i> + 2 &gt; 0  ⇒  <i>y</i> &gt; −2;  <i>y</i> − 5 &gt; 0  ⇒  <i>y</i> &gt; 5.','Екі шарт бірге орындалуы үшін <b><i>y</i> &gt; 5</b>.'],
+   desc:[['Қабырғалардың оң болу шартын ескеріп, мәндер жиынын анықтайды',1]],
+   err:'Тек бірінші шартты ескеру (<i>y</i> &gt; −2).' },
+ { goal:'6.2.1.5', text:'Жақшаны ашыңыз: −(3<i>a</i> + 4<i>b</i> − 2)',
+   parts:[{type:'choice', options:['−3<i>a</i> + 4<i>b</i> − 2','−3<i>a</i> − 4<i>b</i> + 2','3<i>a</i> − 4<i>b</i> + 2','−3<i>a</i> − 4<i>b</i> − 2'], correct:1}],
+   sol:['Жақша алдындағы «−» таңбасы барлық мүшелердің таңбасын өзгертеді:','−(3<i>a</i> + 4<i>b</i> − 2) = <b>−3<i>a</i> − 4<i>b</i> + 2</b>'],
+   desc:[['Жақшадағы барлық мүшелердің таңбасын өзгертеді',1]],
+   err:'Соңғы мүшенің таңбасын өзгертпеу (−3<i>a</i> − 4<i>b</i> − 2).' },
+ { goal:'6.2.1.6', text:'Өрнекті ықшамдап, коэффициентін табыңыз: 2,5 · <i>x</i> · (−4) · <i>y</i>',
+   parts:[{type:'num', answer:'−10'}],
+   sol:['2,5 · (−4) = −10.','2,5 · <i>x</i> · (−4) · <i>y</i> = −10<i>xy</i>  ⇒  коэффициенті <b>−10</b>.'],
+   desc:[['Сандық көбейткіштердің көбейтіндісін таңбасын ескеріп табады',1]],
+   err:'Минус таңбасын жоғалту (10).' },
+ { goal:'6.2.1.7', text:'Ұқсас қосылғыштарды біріктіріңіз: 6<i>a</i> + 2<i>b</i> − 9<i>a</i> − 5<i>b</i>. Нәтижені □<i>a</i> + □<i>b</i> түрінде жазғанда коэффициенттерді енгізіңіз.',
+   parts:[{type:'num', label:'<i>a</i>-ның коэффициенті:', answer:'−3'},{type:'num', label:'<i>b</i>-ның коэффициенті:', answer:'−3'}],
+   sol:['(6<i>a</i> − 9<i>a</i>) + (2<i>b</i> − 5<i>b</i>) = −3<i>a</i> − 3<i>b</i>','<i>a</i>-ның коэффициенті <b>−3</b>, <i>b</i>-ның коэффициенті <b>−3</b>.'],
+   desc:[['<i>a</i> бар ұқсас мүшелерді біріктіреді',1],['<i>b</i> бар ұқсас мүшелерді біріктіреді',1]],
+   err:'Коэффициенттерді таңбасыз жазу (3; 3).' },
+ { goal:'6.2.1.8', text:'Қай теңдік тепе-теңдік болып табылады?',
+   parts:[{type:'choice', options:['2(<i>y</i> − 1) = 2<i>y</i> − 1','4(<i>b</i> + 3) = 4<i>b</i> + 12','<i>a</i> + <i>b</i> = <i>a</i> − <i>b</i>','−(<i>a</i> − <i>b</i>) = −<i>a</i> − <i>b</i>'], correct:1}],
+   sol:['2(<i>y</i> − 1) = 2<i>y</i> − 2 ≠ 2<i>y</i> − 1; <i>a</i> + <i>b</i> = <i>a</i> − <i>b</i> тек <i>b</i> = 0 болғанда; −(<i>a</i> − <i>b</i>) = −<i>a</i> + <i>b</i>.','4(<i>b</i> + 3) = 4<i>b</i> + 12 – кез келген <i>b</i> үшін дұрыс.'],
+   desc:[['Тепе-теңдікті анықтамасы бойынша таниды',1]],
+   err:'−(<i>a</i> − <i>b</i>) жақшасын қате ашу.' },
+ { goal:'6.2.1.9', text:'Өрнекті ықшамдаңыз: 0,5(8<i>b</i> − 4) + (3<i>b</i> + 2). Нәтиже □ · <i>b</i> түрінде болады. Бос орынға келетін санды жазыңыз.',
+   parts:[{type:'num', answer:'7'}],
+   sol:['0,5 · 8<i>b</i> − 0,5 · 4 + 3<i>b</i> + 2 = 4<i>b</i> − 2 + 3<i>b</i> + 2','= (4<i>b</i> + 3<i>b</i>) + (−2 + 2) = <b>7<i>b</i></b>'],
+   desc:[['Жақшаларды ашып, ұқсас мүшелерді біріктіреді',1]],
+   err:'0,5 · 8<i>b</i> = 16<i>b</i> деп көбейту.' },
+ { goal:'6.2.1.9', text:`2(3<i>x</i> + 1) − 4(<i>x</i> − 2) өрнегін ықшамдап, <i>x</i> = −${F(3,2)} болғандағы мәнін табыңыз.`,
+   parts:[{type:'choice', label:'а) Ықшамдалған түрі:', options:['2<i>x</i> + 10','2<i>x</i> − 6','10<i>x</i> + 10','2<i>x</i> + 6'], correct:0},{type:'num', label:'ә) Өрнектің мәні:', answer:'7'}],
+   sol:['2(3<i>x</i> + 1) − 4(<i>x</i> − 2) = 6<i>x</i> + 2 − 4<i>x</i> + 8 = <b>2<i>x</i> + 10</b>',`<i>x</i> = −${F(3,2)}: 2 · (−${F(3,2)}) + 10 = −3 + 10 = <b>7</b>`],
+   desc:[['Өрнекті тепе-тең түрлендіріп ықшамдайды',1],['Ықшамдалған өрнектің мәнін есептейді',1]],
+   err:'−4(<i>x</i> − 2) жақшасын ашқанда −8 деп жазу (2<i>x</i> − 6).' },
+ { goal:'6.5.2.4', text:'Бір дәптердің бағасы 120 теңге, бір қаламның бағасы 250 теңге. Ерлан <i>x</i> дәптер және <i>y</i> қалам сатып алды.',
+   parts:[{type:'choice', label:'а) Сатып алу құнын (<i>S</i>) өрнектейтін формула:', options:['<i>S</i> = 250<i>x</i> + 120<i>y</i>','<i>S</i> = 370(<i>x</i> + <i>y</i>)','<i>S</i> = 120<i>x</i> + 250<i>y</i>','<i>S</i> = 120 + 250 + <i>x</i> + <i>y</i>'], correct:2},
+          {type:'num', label:'ә) <i>x</i> = 5, <i>y</i> = 2 болғанда <i>S</i> (теңге):', answer:'1100'},
+          {type:'num', label:'б) 2000 теңгеден қалған ақша (теңге):', answer:'900'}],
+   sol:['Дәптерлердің құны – 120<i>x</i>, қаламдардың құны – 250<i>y</i>. Демек <b><i>S</i> = 120<i>x</i> + 250<i>y</i></b>.','<i>S</i> = 120 · 5 + 250 · 2 = 600 + 500 = <b>1100</b> теңге.','2000 − 1100 = <b>900</b> теңге.'],
+   desc:[['Мәтін бойынша формула құрастырады',1],['Формула бойынша мәнін есептейді',1],['Қалған ақшаны табады',1]],
+   err:'Бағаларды шатастыру (250<i>x</i> + 120<i>y</i>).' }
+]};
+
+const SUB = ['а','ә','б'];
+
+function renderVariant(n){
+  const sec = document.getElementById('pV'+n);
+  let h = `<div class="card"><h2>${n}-нұсқа · шешімдер мен бағалау критерийлері</h2><div class="sub sans" style="font-size:14px">Әр тапсырмада: шарты, дұрыс жауабы, шешімі, дескрипторлар және типтік қателер.</div></div>`;
+  V[n].forEach((t,i)=>{
+    const pts = t.desc.reduce((s,d)=>s+d[1],0);
+    h += `<div class="task"><div class="thead"><span class="tnum">${i+1}-тапсырма</span><span class="tgoal">${t.goal} · ${pts} балл</span></div><div>${t.text}</div>`;
+    t.parts.forEach(p=>{
+      if (p.label) h += `<div class="plabel">${p.label}</div>`;
+      if (p.type==='choice'){
+        h += '<ul class="opts">' + p.options.map((o,k)=>`<li class="${k===p.correct?'right':''}"><span class="let">${LET[k]}</span><span>${o}</span></li>`).join('') + '</ul>';
+      } else {
+        h += `<div><span class="ans">Жауабы: ${p.answer}</span></div>`;
+      }
+    });
+    h += `<div class="sol"><div class="h">Шешуі</div>${t.sol.map(s=>`<p>${s}</p>`).join('')}</div>`;
+    h += `<div class="crit"><table><thead><tr><th>Дескриптор</th><th class="c" style="width:70px">Балл</th></tr></thead><tbody>`;
+    t.desc.forEach((d,k)=>{
+      const tag = t.desc.length>1 ? `${SUB[k]}) ` : '';
+      h += `<tr><td>${tag}Білім алушы ${d[0].charAt(0).toLowerCase()+d[0].slice(1)}</td><td class="c">${d[1]}</td></tr>`;
+    });
+    h += `</tbody></table></div>`;
+    h += `<div class="err"><b>Типтік қате:</b> ${t.err}</div></div>`;
+  });
+  h += `<div class="card"><table><tfoot><tr><td>${n}-нұсқа бойынша барлығы</td><td class="c" style="width:70px">15</td></tr></tfoot></table></div>`;
+  sec.innerHTML = h;
+}
+
+function shortAns(t){
+  return t.parts.map((p,k)=>{
+    const pre = t.parts.length>1 ? `${SUB[k]}) ` : '';
+    return pre + (p.type==='choice' ? `<b>${LET[p.correct]}</b> (${p.options[p.correct]})` : `<b>${p.answer}</b>`);
+  }).join('<br>');
+}
+
+function renderKey(){
+  let h='';
+  V[1].forEach((t,i)=>{
+    const pts = t.desc.reduce((s,d)=>s+d[1],0);
+    h += `<tr><td class="c">${i+1}</td><td>${t.goal}</td><td>${shortAns(t)}</td><td>${shortAns(V[2][i])}</td><td class="c">${pts}</td></tr>`;
+  });
+  document.getElementById('keyBody').innerHTML = h;
+  document.getElementById('goalTable').innerHTML = GOALS.map(g=>`<tr><td><b>${g[0]}</b> ${g[1]}</td><td>${g[2]}</td><td class="c">${g[3]}</td></tr>`).join('');
+}
+
+renderVariant(1); renderVariant(2); renderKey();
+
+document.querySelectorAll('.tabs button[data-p]').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.tabs button[data-p]').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    document.querySelectorAll('.panel').forEach(p=>p.classList.add('hidden'));
+    document.getElementById(b.dataset.p).classList.remove('hidden');
+    window.scrollTo(0,0);
+  });
+});
+</script>
+</body>
+</html>
